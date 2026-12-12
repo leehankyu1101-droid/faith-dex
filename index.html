@@ -105,13 +105,17 @@
           <i data-lucide="sparkles" class="w-5 h-5"></i>
         </div>
         <div>
-          <div class="text-[11px] font-bold tracking-wider uppercase text-amber-200 leading-none">2027 교회 초등부 교육목표</div>
-          <h1 class="text-lg sm:text-xl font-black tracking-tight leading-tight">믿음의 도감 AR</h1>
+          <div id="header-subtitle" class="text-[11px] font-bold tracking-wider uppercase text-amber-200 leading-none">2027 교회 초등부 교육목표</div>
+          <h1 id="header-title" class="text-lg sm:text-xl font-black tracking-tight leading-tight">믿음의 도감 AR</h1>
         </div>
       </div>
 
-      <div class="flex items-center gap-2">
-        <div class="bg-white/20 backdrop-blur-sm rounded-full px-3 py-1 flex items-center gap-1.5 text-xs sm:text-sm font-bold">
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button id="btn-lang-toggle" class="bg-white/20 hover:bg-white/30 backdrop-blur-sm border border-white/30 rounded-full px-2.5 py-1 flex items-center gap-1 text-xs font-extrabold transition active:scale-95" title="언어 변경 / Сменить язык">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-amber-200"></i>
+          <span id="lang-toggle-label">RU</span>
+        </button>
+        <div class="bg-white/20 backdrop-blur-sm rounded-full px-2.5 sm:px-3 py-1 flex items-center gap-1.5 text-xs sm:text-sm font-bold">
           <i data-lucide="book-open-check" class="w-4 h-4 text-amber-300"></i>
           <span id="header-progress">3 / 28</span>
         </div>
@@ -143,9 +147,7 @@
 
         <div class="flex items-center gap-1.5 w-full sm:w-auto">
           <input id="spot-code-input" type="text" placeholder="스팟 코드 (예: SPOT-01)" class="flex-1 sm:w-44 px-3 py-1.5 text-xs rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 font-semibold uppercase" />
-          <button id="btn-scan-code" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-400 text-indigo-950 hover:bg-amber-300 transition whitespace-nowrap">
-            코드 소환
-          </button>
+          <button id="btn-scan-code" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-400 text-indigo-950 hover:bg-amber-300 transition whitespace-nowrap">코드 소환</button>
         </div>
       </div>
 
@@ -196,11 +198,11 @@
           </button>
           <button id="btn-ar-photo" class="px-3.5 py-2.5 rounded-2xl bg-white/90 backdrop-blur text-slate-800 font-bold text-xs sm:text-sm shadow-lg hover:bg-white active:scale-95 transition flex items-center gap-1.5">
             <i data-lucide="aperture" class="w-4 h-4 text-indigo-600"></i>
-            <span>AR 인증샷</span>
+            <span id="btn-ar-photo-text">AR 인증샷</span>
           </button>
           <button id="btn-ar-next" class="px-3 py-2.5 rounded-2xl bg-slate-900/75 backdrop-blur text-white font-bold text-xs sm:text-sm border border-white/25 hover:bg-slate-800 active:scale-95 transition flex items-center gap-1">
             <i data-lucide="radar" class="w-4 h-4 text-sky-300"></i>
-            <span>다른 스팟</span>
+            <span id="btn-ar-next-text">다른 스팟</span>
           </button>
         </div>
       </div>
@@ -210,9 +212,9 @@
         <div class="flex items-center justify-between mb-2">
           <span class="text-xs font-extrabold text-slate-600 flex items-center gap-1">
             <i data-lucide="map-pin" class="w-3.5 h-3.5 text-indigo-600"></i>
-            교회 내 AR 출현 구역 빠른 이동 (총 28종)
+            <span id="quick-spot-title">교회 내 AR 출현 구역 빠른 이동 (총 28종)</span>
           </span>
-          <span class="text-[11px] text-slate-400 font-medium">좌우로 밀어 선택</span>
+          <span id="quick-spot-hint" class="text-[11px] text-slate-400 font-medium">좌우로 밀어 선택</span>
         </div>
         <div id="quick-spot-list" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
       </div>
@@ -223,13 +225,13 @@
       <!-- Progress Banner -->
       <div class="bg-gradient-to-br from-indigo-600 to-violet-600 rounded-3xl p-4 sm:p-5 text-white shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <div class="text-xs font-bold text-indigo-200 uppercase tracking-wider">2027 초등부 성경 연대기 도감</div>
-          <h2 class="text-xl font-black mt-0.5">나의 믿음의 도감</h2>
+          <div id="dex-banner-sub" class="text-xs font-bold text-indigo-200 uppercase tracking-wider">2027 초등부 성경 연대기 도감</div>
+          <h2 id="dex-banner-title" class="text-xl font-black mt-0.5">나의 믿음의 도감</h2>
           <p id="dex-rank-text" class="text-xs sm:text-sm text-indigo-100 mt-1">탐험가 등급: 꼬마 믿음 순례자</p>
         </div>
         <div class="sm:w-56 bg-white/15 rounded-2xl p-3 backdrop-blur-sm">
           <div class="flex justify-between text-xs font-bold mb-1.5">
-            <span>수집 달성률</span>
+            <span id="dex-progress-label">수집 달성률</span>
             <span id="dex-percent">10%</span>
           </div>
           <div class="w-full h-2.5 bg-black/25 rounded-full overflow-hidden">
@@ -247,7 +249,7 @@
 
         <label class="flex items-center gap-1.5 text-xs font-bold text-slate-600 bg-white px-3.5 py-2 rounded-full border border-slate-200 cursor-pointer select-none">
           <input id="toggle-teacher-preview" type="checkbox" class="rounded text-indigo-600 focus:ring-indigo-500" />
-          <span>교사용 전체 보기</span>
+          <span id="label-teacher-preview">교사용 전체 보기</span>
         </label>
       </div>
 
@@ -272,10 +274,10 @@
       <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-slate-200">
         <div class="flex items-center justify-between gap-2 mb-3">
           <div>
-            <h2 class="text-lg font-black text-slate-800">교회 곳곳 탐험 지도</h2>
-            <p class="text-xs text-slate-500">시대별 스팟을 따라 걸으며 28종의 성경 인물과 지형을 완성하세요.</p>
+            <h2 id="map-title" class="text-lg font-black text-slate-800">교회 곳곳 탐험 지도</h2>
+            <p id="map-sub" class="text-xs text-slate-500">시대별 스팟을 따라 걸으며 28종의 성경 인물과 지형을 완성하세요.</p>
           </div>
-          <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">총 28개 스팟</span>
+          <span id="map-badge" class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">총 28개 스팟</span>
         </div>
 
         <div id="mission-list" class="space-y-4"></div>
@@ -287,12 +289,12 @@
       <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-sm border border-slate-200 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <span class="text-[11px] font-bold text-indigo-600 uppercase tracking-wider">선생님 전용 설정</span>
-            <h2 class="text-lg font-black text-slate-800">교회 공간별 스팟 & 안내 카드 관리</h2>
+            <span id="teacher-kicker" class="text-[11px] font-bold text-indigo-600 uppercase tracking-wider">선생님 전용 설정</span>
+            <h2 id="teacher-title" class="text-lg font-black text-slate-800">교회 공간별 스팟 & 안내 카드 관리</h2>
           </div>
           <button id="btn-reset-progress" class="px-3 py-1.5 rounded-xl bg-rose-50 text-rose-600 text-xs font-bold hover:bg-rose-100 transition flex items-center gap-1">
             <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
-            탐험 기록 초기화
+            <span id="btn-reset-text">탐험 기록 초기화</span>
           </button>
         </div>
 
@@ -346,19 +348,19 @@
     <div class="max-w-4xl mx-auto grid grid-cols-4 h-16">
       <button data-tab="ar" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 text-indigo-600 font-bold">
         <i data-lucide="scan-eye" class="w-5 h-5"></i>
-        <span class="text-[11px]">AR 탐험</span>
+        <span id="nav-label-ar" class="text-[11px]">AR 탐험</span>
       </button>
       <button data-tab="dex" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600 font-medium">
         <i data-lucide="book-heart" class="w-5 h-5"></i>
-        <span class="text-[11px]">믿음 도감</span>
+        <span id="nav-label-dex" class="text-[11px]">믿음 도감</span>
       </button>
       <button data-tab="map" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600 font-medium">
         <i data-lucide="map" class="w-5 h-5"></i>
-        <span class="text-[11px]">탐험 지도</span>
+        <span id="nav-label-map" class="text-[11px]">탐험 지도</span>
       </button>
       <button data-tab="teacher" class="nav-tab-btn flex flex-col items-center justify-center gap-0.5 text-slate-400 hover:text-slate-600 font-medium">
         <i data-lucide="sliders-horizontal" class="w-5 h-5"></i>
-        <span class="text-[11px]">교사 도구</span>
+        <span id="nav-label-teacher" class="text-[11px]">교사 도구</span>
       </button>
     </div>
   </nav>
@@ -393,14 +395,14 @@
           </div>
 
           <div>
-            <h4 class="text-xs font-extrabold text-slate-400 uppercase tracking-wider mb-1">초등부 눈높이 성경 이야기</h4>
+            <h4 id="modal-story-heading" class="text-xs font-extrabold text-slate-400 uppercase tracking-wider mb-1">초등부 눈높이 성경 이야기</h4>
             <p id="modal-story" class="text-sm text-slate-700 leading-relaxed"></p>
           </div>
 
           <div class="bg-amber-50 border border-amber-200/80 rounded-2xl p-3.5">
             <div class="text-xs font-extrabold text-amber-800 flex items-center gap-1 mb-1">
               <i data-lucide="compass" class="w-4 h-4"></i>
-              <span>배경 지식 & 믿음 포인트</span>
+              <span id="modal-fact-heading">배경 지식 & 믿음 포인트</span>
             </div>
             <p id="modal-fact" class="text-xs sm:text-sm text-amber-950 leading-relaxed"></p>
           </div>
@@ -409,7 +411,7 @@
             <div class="flex items-center justify-between mb-2">
               <h4 class="text-sm font-black text-slate-800 flex items-center gap-1.5">
                 <i data-lucide="help-circle" class="w-4 h-4 text-indigo-600"></i>
-                믿음 퀴즈 (별 +1)
+                <span id="modal-quiz-heading">믿음 퀴즈 (별 +1)</span>
               </h4>
               <span id="modal-quiz-status" class="text-xs font-bold text-slate-400">도전 가능</span>
             </div>
@@ -427,7 +429,7 @@
       <div class="flex items-center justify-between">
         <h3 class="font-black text-slate-800 flex items-center gap-1.5">
           <i data-lucide="camera" class="w-4 h-4 text-indigo-600"></i>
-          AR 믿음 인증샷 완성!
+          <span id="photo-modal-title">AR 믿음 인증샷 완성!</span>
         </h3>
         <button id="btn-close-photo" class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-slate-200">
           <i data-lucide="x" class="w-4 h-4"></i>
@@ -437,7 +439,7 @@
       <div class="flex gap-2">
         <a id="btn-download-photo" download="2027_믿음의도감_AR인증샷.png" class="flex-1 py-2.5 rounded-xl bg-indigo-600 text-white font-bold text-xs text-center hover:bg-indigo-700 transition flex items-center justify-center gap-1.5">
           <i data-lucide="download" class="w-4 h-4"></i>
-          사진 저장하기
+          <span id="photo-download-text">사진 저장하기</span>
         </a>
       </div>
     </div>
@@ -507,6 +509,454 @@
       era4: { title: '4. 분열 왕국 & 선지자 시대', badge: '4. 분열·선지자', color: 'bg-violet-500' },
       era5: { title: '5. 포로 귀환 및 후기 선지자 시대', badge: '5. 포로 귀환', color: 'bg-rose-500' },
       place: { title: '성경 속 주요 지형 & 장소', badge: '성경 지형', color: 'bg-teal-500' }
+    };
+
+
+    const UI_TEXT = {
+      ko: {
+        headerSubtitle: '2027 교회 초등부 교육목표',
+        headerTitle: '믿음의 도감 AR',
+        langToggle: 'RU',
+        camOn: '실제 카메라 켜기',
+        camOff: '카메라 끄기',
+        bgPrefix: '배경: ',
+        simBgs: ['초등부실', '본당 복도', '야외 정원'],
+        spotPlaceholder: '스팟 코드 (예: SPOT-01)',
+        scanCode: '코드 소환',
+        arSub: '터치해서 도감에 등록하거나 퀴즈를 풀어보세요!',
+        arCapture: '도감 등록하기',
+        arViewDex: '도감에서 보기',
+        arPhoto: 'AR 인증샷',
+        arNext: '다른 스팟',
+        arExploring: 'AR 탐색 중',
+        arUnlockedBadge: '등록 완료',
+        arNewPrefix: '새로운 ',
+        arNewSuffix: ' 발견!',
+        quickSpotTitle: '교회 내 AR 출현 구역 빠른 이동 (총 28종)',
+        quickSpotHint: '좌우로 밀어 선택',
+        dexBannerSub: '2027 초등부 성경 연대기 도감',
+        dexBannerTitle: '나의 믿음의 도감',
+        dexProgressLabel: '수집 달성률',
+        dexSearchPlaceholder: '인물, 지형, 키워드 검색...',
+        teacherPreview: '교사용 전체 보기',
+        filters: {
+          all: '전체 (28)', era1: '1. 창세기 (7)', era2: '2. 출애굽·사사 (7)',
+          era3: '3. 왕국 (2)', era4: '4. 분열·선지자 (6)', era5: '5. 포로귀환 (3)',
+          place: '성경 지형 (3)', locked: '미발견'
+        },
+        rank1: '꼬마 믿음 순례자',
+        rank2: '용감한 성경 탐험대장',
+        rank3: '위대한 성경 역사 박사',
+        rank4: '2027 믿음의 도감 마스터!',
+        rankLabel: '탐험가 등급: ',
+        emptyDex: '조건에 맞는 도감 카드가 없어요.',
+        unknownTitle: '??? (미발견)',
+        unknownSub: 'AR 탐험에서 찾아보세요!',
+        quizDone: '퀴즈 완료',
+        quizTry: '퀴즈 도전',
+        lockedLabel: '잠김',
+        mapTitle: '교회 곳곳 탐험 지도',
+        mapSub: '시대별 스팟을 따라 걸으며 28종의 성경 인물과 지형을 완성하세요.',
+        mapBadge: '총 28개 스팟',
+        foundPrefix: '발견 완료: ',
+        hintPrefix: '힌트: ',
+        viewAgain: '다시 보기',
+        summonAr: 'AR 소환',
+        teacherKicker: '선생님 전용 설정',
+        teacherTitle: '교회 공간별 스팟 & 안내 카드 관리',
+        resetBtn: '탐험 기록 초기화',
+        navAr: 'AR 탐험',
+        navDex: '믿음 도감',
+        navMap: '탐험 지도',
+        navTeacher: '교사 도구',
+        storyHeading: '초등부 눈높이 성경 이야기',
+        factHeading: '배경 지식 & 믿음 포인트',
+        quizHeading: '믿음 퀴즈 (별 +1)',
+        quizSolvedStatus: '★ 별 스탬프 획득 완료!',
+        quizUnsolvedStatus: '정답을 맞히면 별 +1',
+        photoTitle: 'AR 믿음 인증샷 완성!',
+        photoDownload: '사진 저장하기',
+        copyQrLink: 'QR 링크 복사',
+        typePerson: '성경 인물',
+        typePlace: '성경 지형',
+        toastCorrect: '정답이에요! 믿음 별 스탬프 +1 획득!',
+        toastAlreadySolved: '이미 별 스탬프를 획득한 퀴즈예요!',
+        toastWrong: '아쉬워요! 위 성경 이야기를 다시 읽어볼까요?',
+        toastCamOff: '가상 탐험 배경으로 전환되었어요.',
+        toastCamOn: '실제 카메라 AR 모드가 켜졌어요!',
+        toastCamFallback: '카메라 권한이 없어 가상 AR 배경 모드로 동작해요.',
+        toastReset: '탐험 기록이 초기 상태로 돌아갔어요.',
+        toastBadCode: '코드를 확인해주세요! (SPOT-01 ~ SPOT-31)',
+        toastLangChanged: '한국어로 변경되었어요!'
+      },
+      ru: {
+        headerSubtitle: '2027 Детская школа · Церковь',
+        headerTitle: 'Энциклопедия Веры AR',
+        langToggle: '한국어',
+        camOn: 'Включить камеру',
+        camOff: 'Выключить камеру',
+        bgPrefix: 'Фон: ',
+        simBgs: ['Детский класс', 'Зал церкви', 'Сад'],
+        spotPlaceholder: 'Код (напр. SPOT-01)',
+        scanCode: 'Открыть',
+        arSub: 'Нажми, чтобы добавить в альбом и пройти викторину!',
+        arCapture: 'В альбом веры',
+        arViewDex: 'Открыть карточку',
+        arPhoto: 'AR Фото',
+        arNext: 'Другой спот',
+        arExploring: 'Поиск AR',
+        arUnlockedBadge: 'Открыто',
+        arNewPrefix: 'Новый объект: ',
+        arNewSuffix: '!',
+        quickSpotTitle: 'Быстрый переход по точкам церкви (всего 28)',
+        quickSpotHint: 'Листай вбок',
+        dexBannerSub: 'Библейский альбом веры 2027',
+        dexBannerTitle: 'Мой Альбом Веры',
+        dexProgressLabel: 'Прогресс',
+        dexSearchPlaceholder: 'Поиск героя, места, темы...',
+        teacherPreview: 'Режим учителя (все)',
+        filters: {
+          all: 'Все (28)', era1: '1. Бытие (7)', era2: '2. Исход·Судьи (7)',
+          era3: '3. Царство (2)', era4: '4. Пророки (6)', era5: '5. Возвращение (3)',
+          place: 'Места Библии (3)', locked: 'Закрытые'
+        },
+        rank1: 'Юный паломник веры',
+        rank2: 'Смелый исследователь Библии',
+        rank3: 'Знаток библейской истории',
+        rank4: 'Мастер Альбома Веры 2027!',
+        rankLabel: 'Звание: ',
+        emptyDex: 'Карточки по этому фильтру не найдены.',
+        unknownTitle: '??? (Не открыто)',
+        unknownSub: 'Найди в режиме AR Поиска!',
+        quizDone: 'Викторина ✓',
+        quizTry: 'Викторина',
+        lockedLabel: 'Закрыто',
+        mapTitle: 'Карта миссий по церкви',
+        mapSub: 'Обойди точки в церкви и собери все 28 героев и мест Библии!',
+        mapBadge: 'Всего 28 точек',
+        foundPrefix: 'Найдено: ',
+        hintPrefix: 'Подсказка: ',
+        viewAgain: 'Открыть',
+        summonAr: 'В AR',
+        teacherKicker: 'Настройки для учителей',
+        teacherTitle: 'Точки церкви и печать QR-карточек',
+        resetBtn: 'Сбросить прогресс',
+        navAr: 'AR Поиск',
+        navDex: 'Альбом',
+        navMap: 'Карта',
+        navTeacher: 'Учителю',
+        storyHeading: 'Библейская история для детей',
+        factHeading: 'Интересный факт и урок веры',
+        quizHeading: 'Викторина веры (+1 звезда)',
+        quizSolvedStatus: '★ Звезда получена!',
+        quizUnsolvedStatus: 'Ответь верно и получи +1 ★',
+        photoTitle: 'AR Фото готово!',
+        photoDownload: 'Сохранить фото',
+        copyQrLink: 'Копир. QR ссылку',
+        typePerson: 'Герой Библии',
+        typePlace: 'Место Библии',
+        toastCorrect: 'Правильно! Ты получил +1 звезду веры!',
+        toastAlreadySolved: 'Ты уже получил звезду за эту викторину!',
+        toastWrong: 'Попробуй ещё раз! Прочитай историю выше.',
+        toastCamOff: 'Включён виртуальный фон AR.',
+        toastCamOn: 'Камера AR успешно включена!',
+        toastCamFallback: 'Нет доступа к камере — работает виртуальный AR фон.',
+        toastReset: 'Прогресс сброшен к началу.',
+        toastBadCode: 'Проверь код! (SPOT-01 ~ SPOT-31)',
+        toastLangChanged: 'Язык переключён на русский!'
+      }
+    };
+
+    const RU_ERA_META = {
+      era1: { title: '1. Эпоха Бытия (Творение и Патриархи)', badge: '1. Бытие' },
+      era2: { title: '2. Исход и Эпоха Судей', badge: '2. Исход·Судьи' },
+      era3: { title: '3. Эпоха Царства Израиля', badge: '3. Царство' },
+      era4: { title: '4. Эпоха Пророков', badge: '4. Пророки' },
+      era5: { title: '5. Возвращение из плена', badge: '5. Возвращение' },
+      place: { title: 'Места и география Библии', badge: 'Места Библии' }
+    };
+
+    const RU_ENTRIES = {
+      adam_eve: {
+        name: 'Адам и Ева', subtitle: 'Первые люди в прекрасном Эдемском саду',
+        defaultSpot: 'Холл 1 этажа', keyword: 'Творение и послушание',
+        verseRef: 'Бытие 1:27',
+        verseText: 'И сотворил Бог человека по образу Своему, по образу Божию сотворил его',
+        story: 'Адам и Ева были первыми людьми, которых создал Бог. Они счастливо жили с Богом в Эдемском саду, но ослушались Его. Даже после этого Бог не перестал любить людей и пообещал Спасителя.',
+        fact: 'Название «Эдем» означает «сад радости». Всё, что сотворил Бог в начале, было очень хорошо!',
+        quizQ: 'Как назывался прекрасный сад, в котором жили Адам и Ева?',
+        quizOptions: ['Эдемский сад', 'Галилейский сад', 'Оливковый сад']
+      },
+      cain_abel: {
+        name: 'Каин и Авель', subtitle: 'Сыновья Адама и Евы, история первого приношения',
+        defaultSpot: 'Доска объявлений в холле', keyword: 'Искреннее сердце',
+        verseRef: 'Бытие 4:4',
+        verseText: 'И призрел Господь на Авеля и на дар его',
+        story: 'Старший брат Каин был земледельцем, а младший Авель пас овец. Авель принёс Богу дар от чистого сердца и с верой, а Каин позавидовал брату и совершил тяжёлый грех.',
+        fact: 'Богу важно не то, какой подарок мы приносим, а искренняя любовь и вера в нашем сердце.',
+        quizQ: 'Почему Бог с радостью принял приношение Авеля?',
+        quizOptions: ['Он принёс его раньше брата', 'Он принёс его с верой и от чистого сердца', 'Он спрятал его от всех']
+      },
+      noah: {
+        name: 'Ной', subtitle: 'Праведник, построивший ковчег по слову Бога',
+        defaultSpot: 'Лестничная площадка', keyword: 'Верность и послушание',
+        verseRef: 'Бытие 6:22',
+        verseText: 'И сделал Ной всё: как повелел ему Бог, так он и сделал',
+        story: 'Когда люди на земле забыли Бога, Ной оставался верным Ему. По слову Бога он построил огромный деревянный ковчег, в котором спаслись его семья и животные во время великого потопа.',
+        fact: 'Ковчег Ноя был длиной около 135 метров — больше современного футбольного поля!',
+        quizQ: 'Как назывался большой корабль, который Ной построил по повелению Бога?',
+        quizOptions: ['Ковчег', 'Парусник', 'Лодка']
+      },
+      abraham: {
+        name: 'Авраам', subtitle: 'Отец всех верующих, заключивший завет с Богом',
+        defaultSpot: 'Вход в детский класс', keyword: 'Отец веры',
+        verseRef: 'Бытие 15:5',
+        verseText: 'Посмотри на небо и сосчитай звёзды, если ты можешь счесть их... столько будет у тебя потомков',
+        story: 'Когда Бог сказал Аврааму отправиться в новую землю, он доверился Богу и пошёл, даже не зная пути. Бог пообещал, что его потомков будет так же много, как звёзд на небе.',
+        fact: 'В 100 лет у Авраама родился обещанный сын Исаак, и Авраам стал известен как «отец веры».',
+        quizQ: 'С чем Бог сравнил число будущих потомков Авраама?',
+        quizOptions: ['Со звёздами на небе', 'С высокими облаками', 'С большими камнями']
+      },
+      isaac: {
+        name: 'Исаак', subtitle: 'Сын Авраама, наследник Божьего обетования',
+        defaultSpot: '1-я комната детской школы', keyword: 'Радость и послушание',
+        verseRef: 'Бытие 21:6',
+        verseText: 'Смех сделал мне Бог; кто ни услышит обо мне, рассмеётся',
+        story: 'Исаак родился чудом, когда его родителям Аврааму и Сарре было уже 100 и 90 лет. Он послушно следовал за Богом и унаследовал великое благословение своей семьи.',
+        fact: 'Имя «Исаак» переводится как «смех» — это символ огромной радости от Бога!',
+        quizQ: 'Что означает имя «Исаак»?',
+        quizOptions: ['Смелость', 'Смех (радость)', 'Мудрость']
+      },
+      jacob: {
+        name: 'Иаков (Израиль)', subtitle: 'Предок 12 колен, получивший новое имя Израиль',
+        defaultSpot: '2-я комната детской школы', keyword: 'Благодать и перемена',
+        verseRef: 'Бытие 32:28',
+        verseText: 'Отныне имя тебе будет не Иаков, а Израиль',
+        story: 'Иаков увидел во сне лестницу до самого неба, а позже всю ночь боролся и просил у Бога благословения. Бог изменил его сердце и дал ему новое имя — Израиль.',
+        fact: 'Двенадцать сыновей Иакова стали родоначальниками двенадцати колен Израиля.',
+        quizQ: 'Какое новое имя Бог дал Иакову после ночной встречи?',
+        quizOptions: ['Израиль', 'Едом', 'Галилея']
+      },
+      joseph: {
+        name: 'Иосиф', subtitle: 'Стал правителем Египта и спас свою семью',
+        defaultSpot: '3-я комната детской школы', keyword: 'Прощение и мечта',
+        verseRef: 'Бытие 50:20',
+        verseText: 'Вот, вы умышляли против меня зло; но Бог обратил это в добро',
+        story: 'Братья продали Иосифа в рабство в Египет, но Бог всегда был с ним. Пройдя через трудности, Иосиф стал вторым человеком в Египте, простил братьев и спас свою семью от голода.',
+        fact: 'Иосиф не держал обиды и сказал братьям, что Бог послал его вперёд для сохранения их жизни.',
+        quizQ: 'Кем стал Иосиф в Египте благодаря мудрости от Бога?',
+        quizOptions: ['Главным рыбаком', 'Правителем (премьер-министром) Египта', 'Стражником ворот']
+      },
+      moses: {
+        name: 'Моисей', subtitle: 'Вождь, который вывел Израиль из Египта',
+        defaultSpot: 'Вход в главный зал', keyword: 'Божье водительство',
+        verseRef: 'Исход 14:13',
+        verseText: 'Не бойтесь, стойте и увидите спасение Господне, которое Он соделает вам ныне',
+        story: 'Бог избрал Моисея, чтобы освободить народ Израиля из египетского рабства. По слову Бога Моисей простёр жезл над Красным морем — воды расступились, и народ прошёл по суше.',
+        fact: 'Когда Моисей был младенцем, мама положила его в корзинку на реке Нил, и Бог чудесно сохранил его.',
+        quizQ: 'Что Моисей простёр над Красным морем по слову Бога?',
+        quizOptions: ['Жезл (посох)', 'Золотой щит', 'Деревянную лодку']
+      },
+      aaron: {
+        name: 'Аарон', subtitle: 'Старший брат Моисея, первый первосвященник',
+        defaultSpot: 'Стойка приветствия', keyword: 'Служение и молитва',
+        verseRef: 'Числа 6:24',
+        verseText: 'Да благословит тебя Господь и сохранит тебя!',
+        story: 'Аарон помогал своему младшему брату Моисею говорить с фараоном. Позже Бог поставил Аарона первым первосвященником, чтобы он служил в скинии и благословлял народ.',
+        fact: 'На нагруднике Аарона сверкали 12 драгоценных камней — по одному для каждого колена Израиля.',
+        quizQ: 'Какое важное служение получил Аарон, старший брат Моисея?',
+        quizOptions: ['Первосвященник', 'Военачальник', 'Царь']
+      },
+      joshua: {
+        name: 'Иисус Навин', subtitle: 'Привёл народ в Ханаан и сокрушил стены Иерихона',
+        defaultSpot: 'Коридор за главным залом', keyword: 'Будь твёрд и мужествен',
+        verseRef: 'Иисус Навин 1:9',
+        verseText: 'Будь твёрд и мужествен, не страшись и не ужасайся; ибо с тобою Господь Бог твой',
+        story: 'После Моисея Иисус Навин повёл народ в Обетованную землю. Перед крепкими стенами Иерихона народ послушно обошёл город, затрубил в трубы — и стены рухнули силой Бога!',
+        fact: 'Народ обходил Иерихон по одному разу 6 дней, а на 7-й день обошёл 7 раз и громко воскликнул.',
+        quizQ: 'Как Иисус Навин и народ разрушили стены Иерихона?',
+        quizOptions: ['Стреляли из пушек', 'Послушно обошли город и затрубили в трубы', 'Прорыли тоннель']
+      },
+      gideon: {
+        name: 'Гедеон', subtitle: 'С 300 воинами победил огромное войско',
+        defaultSpot: 'Лестница на 2 этаж', keyword: 'Победа от Бога',
+        verseRef: 'Судьи 7:20',
+        verseText: 'Держали в левой руке своей светильники, а в правой руке трубы, чтобы трубить',
+        story: 'Гедеон сначала боялся сильных врагов, но Бог укрепил его. Всего с 300 воинами, вооружёнными кувшинами, факелами и трубами, Гедеон одержал удивительную победу с Божьей помощью.',
+        fact: 'Сначала у Гедеона было 32 000 воинов, но Бог оставил 300, чтобы все поняли: победа приходит от Бога.',
+        quizQ: 'Чего НЕ было в руках у 300 воинов Гедеона во время ночной победы?',
+        quizOptions: ['Факела в кувшине', 'Трубы', 'Огромной пушки']
+      },
+      samson: {
+        name: 'Самсон', subtitle: 'Сильный судья, получивший особую силу от Бога',
+        defaultSpot: 'Игровая зона 2 этажа', keyword: 'Верность обету',
+        verseRef: 'Судьи 16:28',
+        verseText: 'Господи Боже! вспомни меня и укрепи меня только теперь',
+        story: 'С самого рождения Самсон был посвящён Богу и обладал невероятной силой. Потеряв силу из-за обмана Далиды, он искренне раскаялся и помолился Богу, чтобы защитить свой народ.',
+        fact: 'Длинные волосы Самсона были знаком его особого обещания Богу (обета назорея).',
+        quizQ: 'Что сделал Самсон в конце, чтобы к нему снова вернулась сила от Бога?',
+        quizOptions: ['Стал много тренироваться', 'Искренне помолился Богу', 'Выпил лекарство']
+      },
+      ruth: {
+        name: 'Руфь', subtitle: 'Добрая моавитянка, ставшая прабабушкой царя Давида',
+        defaultSpot: 'Кафе / Комната общения', keyword: 'Любовь и верность',
+        verseRef: 'Руфь 1:16',
+        verseText: 'Народ твой будет моим народом, и твой Бог — моим Богом',
+        story: 'Руфь была из другой страны, но всем сердцем полюбила Бога и не оставила свою свекровь Ноеминь в беде. Она усердно собирала колосья в поле и стала прабабушкой великого царя Давида.',
+        fact: 'В Библии только две книги названы именами женщин: «Книга Руфи» и «Книга Есфири»!',
+        quizQ: 'Прабабушкой какого великого царя Израиля стала добрая Руфь?',
+        quizOptions: ['Царя Давида', 'Царя Саула', 'Царя Навуходоносора']
+      },
+      samuel: {
+        name: 'Самуил', subtitle: 'Последний судья и пророк, слышавший голос Бога',
+        defaultSpot: 'Вход в молитвенную', keyword: 'Слушающее сердце',
+        verseRef: '1 Царств 3:10',
+        verseText: 'Говори, Господи, ибо слышит раб Твой',
+        story: 'С самого детства Самуил жил при храме и однажды ночью услышал, как Бог позвал его по имени. Он вырос великим пророком, всегда молился за народ и помазал на царство Давида.',
+        fact: 'Самуил сказал народу, что никогда не перестанет молиться за них перед Богом.',
+        quizQ: 'Как ответил маленький Самуил, когда ночью услышал голос Бога?',
+        quizOptions: ['Сделал вид, что спит', 'Говори, Господи, ибо слышит раб Твой', 'Убежал домой']
+      },
+      david: {
+        name: 'Давид', subtitle: 'Юный пастух, победивший Голиафа с верой в Бога',
+        defaultSpot: 'Сцена детского зала', keyword: 'Смелая вера',
+        verseRef: '1 Царств 17:45',
+        verseText: 'Я иду против тебя во имя Господа Саваофа, Бога воинств Израильских',
+        story: 'Маленький пастух Давид не испугался огромного великана Голиафа. Он вышел против него не с тяжёлым мечом, а с пращой, камнем и огромной верой в Бога, а позже стал великим царём.',
+        fact: 'Давид прекрасно играл на арфе и написал множество красивых псалмов хвалы Богу!',
+        quizQ: 'На что больше всего надеялся Давид, выходя против великана Голиафа?',
+        quizOptions: ['На тяжёлые доспехи и меч', 'На имя Господа Бога', 'На большое войско']
+      },
+      solomon: {
+        name: 'Соломон', subtitle: 'Мудрый царь, построивший Иерусалимский храм',
+        defaultSpot: 'Музыкальная комната', keyword: 'Мудрость и храм',
+        verseRef: '3 Царств 3:9',
+        verseText: 'Даруй же рабу Твоему сердце разумное, чтобы судить народ Твой',
+        story: 'Став царём, Соломон попросил у Бога не богатства, а мудрости, чтобы справедливо помогать людям. Бог дал ему великую мудрость, и Соломон построил прекрасный храм в Иерусалиме.',
+        fact: 'Царь Соломон записал множество мудрых советов в библейской книге «Притчи».',
+        quizQ: 'О чём прежде всего попросил Соломон у Бога, когда стал царём?',
+        quizOptions: ['О горах золота', 'О мудрости и разумном сердце', 'О сильной армии']
+      },
+      elijah: {
+        name: 'Илия', subtitle: 'Пророк, доказавший на горе Кармил силу живого Бога',
+        defaultSpot: 'Вход на 3 этаж', keyword: 'Живой Бог',
+        verseRef: '3 Царств 18:37',
+        verseText: 'Услышь меня, Господи, услышь меня! Да познает народ сей, что Ты, Господи, Бог',
+        story: 'Когда люди стали поклоняться ложным идолам, пророк Илия помолился на горе Кармил — и огонь сошёл с неба прямо на его жертвенник! Весь народ увидел, что Господь есть истинный Бог.',
+        fact: 'В конце земного пути Илия был вознесён на небо в огненной колеснице!',
+        quizQ: 'Что сошло с неба на горе Кармил, когда пророк Илия помолился Богу?',
+        quizOptions: ['Снег', 'Огонь Господень', 'Камни']
+      },
+      elisha: {
+        name: 'Елисей', subtitle: 'Ученик Илии, совершивший много добрых чудес',
+        defaultSpot: 'Коридор 3 этажа', keyword: 'Двойная сила Духа',
+        verseRef: '4 Царств 2:9',
+        verseText: 'Дух, который в тебе, пусть будет на мне вдвойне',
+        story: 'Елисей верно следовал за своим учителем Илией и попросил двойную силу Божьего Духа. Он помогал бедным, умножил масло у вдовы и исцелил военачальника Неемана в реке Иордан.',
+        fact: 'Нееман послушался Елисея, окунулся в реку Иордан 7 раз и полностью выздоровел!',
+        quizQ: 'О чём попросил Елисей у своего учителя Илии перед расставанием?',
+        quizOptions: ['О большом мече', 'О двойной мере Божьего Духа', 'О царской короне']
+      },
+      isaiah: {
+        name: 'Исаия', subtitle: 'Пророк, предсказавший приход Спасителя Иисуса',
+        defaultSpot: 'Библиотека / Уголок чтения', keyword: 'Надежда на Мессию',
+        verseRef: 'Исаия 9:6',
+        verseText: 'Ибо младенец родился нам — Сын дан нам',
+        story: 'Когда Бог искал вестника, Исаия смело ответил: «Вот я, пошли меня!». За сотни лет до Рождества он подробно предсказал рождение Иисуса Христа — нашего Спасителя.',
+        fact: 'В книге Исаии ровно 66 глав — столько же, сколько всего книг в Библии!',
+        quizQ: 'О приходе Кого заранее предсказал пророк Исаия?',
+        quizOptions: ['Иисуса Христа (Мессии)', 'Голиафа', 'Фараона']
+      },
+      jeremiah: {
+        name: 'Иеремия', subtitle: 'Пророк с добрым сердцем, плакавший о народе',
+        defaultSpot: 'Учительская / Кабинет', keyword: 'Любовь и надежда',
+        verseRef: 'Иеремия 29:11',
+        verseText: 'Ибо только Я знаю намерения, какие имею о вас... намерения во благо, а не на зло',
+        story: 'Иеремию называют «плачущим пророком», потому что он глубоко переживал за свой народ и предупреждал их вернуться к Богу. Он также передал обещание, что Бог подарит им светлое будущее.',
+        fact: 'Бог сказал Иеремии, что знал и избрал его ещё до того, как он родился.',
+        quizQ: 'Кого называют «плачущим пророком» за его глубокую любовь к народу?',
+        quizOptions: ['Иеремию', 'Гедеона', 'Саула']
+      },
+      ezekiel: {
+        name: 'Иезекииль', subtitle: 'Пророк в плену, видевший видение обновления',
+        defaultSpot: 'Переход детского отдела', keyword: 'Новое сердце',
+        verseRef: 'Иезекииль 36:26',
+        verseText: 'И дам вам сердце новое, и дух новый дам вам',
+        story: 'Даже вдали от дома, в вавилонском плену, Бог показал Иезекиилю удивительные видения надежды: как сухие кости оживают и как из храма течёт река живой воды.',
+        fact: 'Через Иезекииля Бог пообещал подарить каждому верующему «новое сердце» и «новый дух».',
+        quizQ: 'Откуда в видении Иезекииля вытекала река живой воды?',
+        quizOptions: ['Из Божьего храма', 'Из середины пустыни', 'С рынка Вавилона']
+      },
+      daniel: {
+        name: 'Даниил', subtitle: 'Молился Богу 3 раза в день и спасся в львином рву',
+        defaultSpot: 'Возле молитвенной 2 этажа', keyword: 'Верная молитва',
+        verseRef: 'Даниил 6:10',
+        verseText: 'Три раза в день преклонял колени, и молился своему Богу, и славословил Его',
+        story: 'Даниилу запретили молиться Богу, угрожая бросить ко львам. Но он не перестал молиться три раза в день! Бог послал Своего ангела, который закрыл пасти львам, и Даниил остался цел и невредим.',
+        fact: 'Трое друзей Даниила тоже остались верны Богу, и Он защитил их даже в огненной печи.',
+        quizQ: 'Сколько раз в день Даниил молился Богу, несмотря на запрет?',
+        quizOptions: ['Один раз в день', 'Три раза в день', 'Один раз в неделю']
+      },
+      ezra: {
+        name: 'Ездра', subtitle: 'Книжник, учивший народ Слову Божьему',
+        defaultSpot: 'Класс изучения Библии', keyword: 'Любовь к Слову',
+        verseRef: 'Ездра 7:10',
+        verseText: 'Ездра расположил сердце своё к тому, чтобы изучать закон Господень и исполнять его',
+        story: 'Когда народ вернулся из плена домой, мудрый учитель Ездра открыл свиток Библии и понятно объяснял людям Божьи заповеди, помогая всем снова жить по Слову Бога.',
+        fact: 'Когда Ездра читал Слово Божье, весь народ вставал и радостно отвечал: «Аминь, аминь!»',
+        quizQ: 'Чему Ездра больше всего учил народ после возвращения домой?',
+        quizOptions: ['Слову и закону Божьему', 'Как строить корабли', 'Как торговать']
+      },
+      nehemiah: {
+        name: 'Неемия', subtitle: 'С молитвой и единством восстановил стены Иерусалима',
+        defaultSpot: 'Вход с парковки', keyword: 'Молитва и единство',
+        verseRef: 'Неемия 6:15',
+        verseText: 'Стена была совершена... в пятьдесят два дня',
+        story: 'Узнав, что стены Иерусалима разрушены, Неемия горячо помолился и отправился восстанавливать город. Несмотря на помехи, народ объединился и с молитвой достроил стены всего за 52 дня!',
+        fact: 'Строители держали в одной руке инструмент для работы, а в другой — защиту, охраняя город.',
+        quizQ: 'За сколько дней Неемия и народ восстановили стены Иерусалима?',
+        quizOptions: ['За 52 дня', 'За 10 лет', 'За 3 дня']
+      },
+      esther: {
+        name: 'Есфирь', subtitle: 'Смелая царица, спасшая свой народ',
+        defaultSpot: 'Комната для новых друзей', keyword: 'Смелость ради других',
+        verseRef: 'Есфирь 4:16',
+        verseText: 'И я и служанки мои будем поститься так же, и потом пойду к царю',
+        story: 'Добрая и смелая Есфирь стала царицей Персии. Когда её народу грозила беда, она попросила всех поститься и молиться три дня, а затем бесстрашно пошла к царю и спасла свой народ.',
+        fact: 'В память о чудесном спасении через Есфирь до сих пор празднуют радостный праздник Пурим.',
+        quizQ: 'О чём Есфирь попросила свой народ, прежде чем пойти к царю?',
+        quizOptions: ['Три дня вместе поститься и молиться', 'Устроить большой пир', 'Убежать далеко']
+      },
+      ararat_mt: {
+        name: 'Гора Арарат', subtitle: 'Высокая гора, где остановился ковчег Ноя',
+        defaultSpot: 'Вход на крышу / лестница', keyword: 'Завет радуги',
+        verseRef: 'Бытие 8:4',
+        verseText: 'И остановился ковчег... на горах Араратских',
+        story: 'Когда воды великого потопа сошли, ковчег Ноя благополучно остановился на вершине горы Арарат. Семья Ноя поблагодарила Бога, а в небе засияла яркая радуга — знак Божьего обещания.',
+        fact: 'Сегодня гора Арарат находится на востоке Турции, её высота — 5 137 метров!',
+        quizQ: 'Какой красивый знак на небе Бог дал Ною как обещание после потопа?',
+        quizOptions: ['Радугу', 'Молнию', 'Снежинку']
+      },
+      galilee: {
+        name: 'Галилейское озеро', subtitle: 'Место, где Иисус призвал учеников и усмирил бурю',
+        defaultSpot: 'Возле комнаты общения', keyword: 'Призвание и мир',
+        verseRef: 'Марка 4:39',
+        verseText: 'Сказал морю: умолкни, перестань. И ветер утих, и сделалась великая тишина',
+        story: 'Красивое озеро, где рыбачили Пётр и Андрей. Здесь Иисус позвал их стать Своими учениками, а во время сильного шторма одним словом успокоил ветер и огромные волны.',
+        fact: 'Галилейское озеро — большое пресное озеро, расположенное примерно на 210 метров ниже уровня моря.',
+        quizQ: 'Что сказал Иисус сильному ветру и волнам на Галилейском озере?',
+        quizOptions: ['Умолкни, перестань', 'Дуй ещё сильнее', 'Выходите из лодки']
+      },
+      sinai: {
+        name: 'Гора Синай', subtitle: 'Святая гора, где Бог дал Моисею Десять заповедей',
+        defaultSpot: 'Сад / Терраса церкви', keyword: 'Слово Божье',
+        verseRef: 'Исход 19:5',
+        verseText: 'Если вы будете слушаться гласа Моего и соблюдать завет Мой, то будете Моим уделом',
+        story: 'Высокая гора в пустыне, куда пришёл народ Израиля после выхода из Египта. Здесь Бог явился в облаке и огне и дал Моисею на каменных скрижалях Десять заповедей для счастливой жизни.',
+        fact: 'В Библии гора Синай также часто называется «гора Хорив».',
+        quizQ: 'Что Бог записал на двух каменных скрижалях и дал Моисею на горе Синай?',
+        quizOptions: ['Десять заповедей', 'Молитву Отче наш', 'Псалмы Давида']
+      }
     };
 
     const ENTRIES = [
@@ -867,6 +1317,7 @@
 
     const STORAGE_KEY = 'faith_dex_2027_v2';
     let state = {
+      lang: 'ko',
       unlockedIds: ['adam_eve', 'david', 'galilee'],
       quizSolvedIds: [],
       customSpots: {},
@@ -881,6 +1332,30 @@
       modalEntryId: null
     };
 
+    function t(key) {
+      return (UI_TEXT[state.lang] && UI_TEXT[state.lang][key]) || UI_TEXT.ko[key] || key;
+    }
+
+    function getEra(eraKey) {
+      const base = ERA_META[eraKey];
+      if (state.lang === 'ru' && RU_ERA_META[eraKey]) {
+        return { ...base, ...RU_ERA_META[eraKey] };
+      }
+      return base;
+    }
+
+    function getEntry(entry) {
+      if (state.lang === 'ru' && RU_ENTRIES[entry.id]) {
+        const r = RU_ENTRIES[entry.id];
+        return {
+          ...entry,
+          ...r,
+          typeLabel: entry.type === 'person' ? t('typePerson') : t('typePlace')
+        };
+      }
+      return entry;
+    }
+
     let cameraStream = null;
     let toastTimer = null;
 
@@ -893,7 +1368,12 @@
           if (Array.isArray(parsed.quizSolvedIds)) state.quizSolvedIds = parsed.quizSolvedIds;
           if (parsed.customSpots && typeof parsed.customSpots === 'object') state.customSpots = parsed.customSpots;
           if (typeof parsed.baseUrl === 'string' && parsed.baseUrl.trim()) state.baseUrl = parsed.baseUrl.trim();
+          if (parsed.lang === 'ko' || parsed.lang === 'ru') state.lang = parsed.lang;
         }
+      } catch (e) {}
+      try {
+        const urlLang = new URLSearchParams(window.location.search).get('lang');
+        if (urlLang === 'ru' || urlLang === 'ko') state.lang = urlLang;
       } catch (e) {}
       if (!state.baseUrl) {
         const loc = window.location;
@@ -908,6 +1388,7 @@
     function saveState() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          lang: state.lang,
           unlockedIds: state.unlockedIds,
           quizSolvedIds: state.quizSolvedIds,
           customSpots: state.customSpots,
@@ -1008,7 +1489,8 @@
       switchTab('ar');
       renderArView();
       launchConfetti();
-      showToast(`QR 스캔 성공! ${getSpotName(found)}의 "${found.name}" 소환!`);
+      const locFound = getEntry(found);
+      showToast(state.lang === 'ru' ? `QR найден! ${getSpotName(found)} · «${locFound.name}»!` : `QR 스캔 성공! ${getSpotName(found)}의 "${locFound.name}" 소환!`);
       return true;
     }
 
@@ -1025,7 +1507,48 @@
     }
 
     function getSpotName(entry) {
-      return state.customSpots[entry.id] || entry.defaultSpot;
+      if (state.customSpots[entry.id]) return state.customSpots[entry.id];
+      return getEntry(entry).defaultSpot;
+    }
+
+    function applyStaticTranslations() {
+      document.documentElement.lang = state.lang;
+      document.getElementById('header-subtitle').textContent = t('headerSubtitle');
+      document.getElementById('header-title').textContent = t('headerTitle');
+      document.getElementById('lang-toggle-label').textContent = t('langToggle');
+      document.getElementById('cam-toggle-label').textContent = state.cameraActive ? t('camOff') : t('camOn');
+      document.getElementById('spot-code-input').placeholder = t('spotPlaceholder');
+      document.getElementById('btn-scan-code').textContent = t('scanCode');
+      document.getElementById('ar-target-sub').textContent = t('arSub');
+      document.getElementById('btn-ar-photo-text').textContent = t('arPhoto');
+      document.getElementById('btn-ar-next-text').textContent = t('arNext');
+      document.getElementById('quick-spot-title').textContent = t('quickSpotTitle');
+      document.getElementById('quick-spot-hint').textContent = t('quickSpotHint');
+      document.getElementById('dex-banner-sub').textContent = t('dexBannerSub');
+      document.getElementById('dex-banner-title').textContent = t('dexBannerTitle');
+      document.getElementById('dex-progress-label').textContent = t('dexProgressLabel');
+      document.getElementById('dex-search-input').placeholder = t('dexSearchPlaceholder');
+      document.getElementById('label-teacher-preview').textContent = t('teacherPreview');
+      document.getElementById('map-title').textContent = t('mapTitle');
+      document.getElementById('map-sub').textContent = t('mapSub');
+      document.getElementById('map-badge').textContent = t('mapBadge');
+      document.getElementById('teacher-kicker').textContent = t('teacherKicker');
+      document.getElementById('teacher-title').textContent = t('teacherTitle');
+      document.getElementById('btn-reset-text').textContent = t('resetBtn');
+      document.getElementById('nav-label-ar').textContent = t('navAr');
+      document.getElementById('nav-label-dex').textContent = t('navDex');
+      document.getElementById('nav-label-map').textContent = t('navMap');
+      document.getElementById('nav-label-teacher').textContent = t('navTeacher');
+      document.getElementById('modal-story-heading').textContent = t('storyHeading');
+      document.getElementById('modal-fact-heading').textContent = t('factHeading');
+      document.getElementById('modal-quiz-heading').textContent = t('quizHeading');
+      document.getElementById('photo-modal-title').textContent = t('photoTitle');
+      document.getElementById('photo-download-text').textContent = t('photoDownload');
+
+      const fMap = t('filters');
+      document.querySelectorAll('.dex-filter-btn').forEach(btn => {
+        if (fMap[btn.dataset.filter]) btn.textContent = fMap[btn.dataset.filter];
+      });
     }
 
     function showToast(msg) {
@@ -1054,27 +1577,31 @@
     }
 
     function renderArView() {
-      const entry = ENTRIES.find(e => e.id === state.currentArId) || ENTRIES[0];
+      const rawEntry = ENTRIES.find(e => e.id === state.currentArId) || ENTRIES[0];
+      const entry = getEntry(rawEntry);
       const isUnlocked = state.unlockedIds.includes(entry.id);
-      const spotName = getSpotName(entry);
+      const spotName = getSpotName(rawEntry);
 
-      document.getElementById('ar-hud-spot').textContent = `${spotName} (${entry.code}) · AR 탐색 중`;
+      document.getElementById('ar-hud-spot').textContent = `${spotName} (${entry.code}) · ${t('arExploring')}`;
       document.getElementById('ar-target-img').src = entry.img;
       document.getElementById('ar-target-name').textContent = entry.name;
-      document.getElementById('ar-target-badge').textContent = isUnlocked ? `${ERA_META[entry.era].badge} · 등록 완료` : `새로운 ${entry.typeLabel} 발견!`;
+      document.getElementById('ar-target-badge').textContent = isUnlocked
+        ? `${getEra(entry.era).badge} · ${t('arUnlockedBadge')}`
+        : `${t('arNewPrefix')}${entry.typeLabel}${t('arNewSuffix')}`;
       document.getElementById('ar-target-badge').className = isUnlocked
         ? 'absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full text-[11px] font-black shadow-md whitespace-nowrap bg-emerald-400 text-emerald-950'
         : 'absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full text-[11px] font-black shadow-md whitespace-nowrap bg-amber-400 text-indigo-950';
 
-      document.getElementById('btn-ar-capture-text').textContent = isUnlocked ? '도감에서 보기' : '도감 등록하기';
+      document.getElementById('btn-ar-capture-text').textContent = isUnlocked ? t('arViewDex') : t('arCapture');
 
       const bg = SIM_BACKGROUNDS[state.simBgIndex];
       document.getElementById('ar-sim-backdrop').style.background = bg.gradient;
-      document.getElementById('sim-bg-label').textContent = `배경: ${bg.name}`;
+      document.getElementById('sim-bg-label').textContent = `${t('bgPrefix')}${t('simBgs')[state.simBgIndex]}`;
 
       const strip = document.getElementById('quick-spot-list');
       strip.innerHTML = '';
-      ENTRIES.forEach(item => {
+      ENTRIES.forEach(rawItem => {
+        const item = getEntry(rawItem);
         const active = item.id === state.currentArId;
         const unlocked = state.unlockedIds.includes(item.id);
         const btn = document.createElement('button');
@@ -1085,7 +1612,7 @@
           <span class="w-2 h-2 rounded-full ${unlocked ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
           <div>
             <div class="text-[11px] font-black leading-tight">${item.name}</div>
-            <div class="text-[10px] ${active ? 'text-indigo-200' : 'text-slate-400'}">${item.code} · ${getSpotName(item)}</div>
+            <div class="text-[10px] ${active ? 'text-indigo-200' : 'text-slate-400'}">${item.code} · ${getSpotName(rawItem)}</div>
           </div>
         `;
         btn.addEventListener('click', () => {
@@ -1103,11 +1630,11 @@
       document.getElementById('dex-percent').textContent = `${pct}%`;
       document.getElementById('dex-progress-bar').style.width = `${pct}%`;
 
-      let rank = '꼬마 믿음 순례자';
-      if (count >= total) rank = '2027 믿음의 도감 마스터!';
-      else if (count >= 20) rank = '위대한 성경 역사 박사';
-      else if (count >= 10) rank = '용감한 성경 탐험대장';
-      document.getElementById('dex-rank-text').textContent = `탐험가 등급: ${rank} (${count}/${total})`;
+      let rank = t('rank1');
+      if (count >= total) rank = t('rank4');
+      else if (count >= 20) rank = t('rank3');
+      else if (count >= 10) rank = t('rank2');
+      document.getElementById('dex-rank-text').textContent = `${t('rankLabel')}${rank} (${count}/${total})`;
 
       document.querySelectorAll('.dex-filter-btn').forEach(btn => {
         const isCurrent = btn.dataset.filter === state.dexFilter;
@@ -1120,7 +1647,8 @@
       grid.innerHTML = '';
 
       const q = state.dexSearch.trim().toLowerCase();
-      const filtered = ENTRIES.filter(entry => {
+      const filtered = ENTRIES.filter(rawEntry => {
+        const entry = getEntry(rawEntry);
         const unlocked = state.unlockedIds.includes(entry.id);
         let passFilter = true;
         if (state.dexFilter === 'locked') passFilter = !unlocked;
@@ -1128,18 +1656,19 @@
 
         if (!passFilter) return false;
         if (!q) return true;
-        return entry.name.toLowerCase().includes(q) || entry.keyword.toLowerCase().includes(q) || entry.subtitle.toLowerCase().includes(q);
+        return entry.name.toLowerCase().includes(q) || entry.keyword.toLowerCase().includes(q) || entry.subtitle.toLowerCase().includes(q) || rawEntry.name.toLowerCase().includes(q);
       });
 
       if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-full text-center py-10 text-sm font-bold text-slate-400 bg-white rounded-3xl border border-dashed border-slate-300">조건에 맞는 도감 카드가 없어요.</div>`;
+        grid.innerHTML = `<div class="col-span-full text-center py-10 text-sm font-bold text-slate-400 bg-white rounded-3xl border border-dashed border-slate-300">${t('emptyDex')}</div>`;
         return;
       }
 
-      filtered.forEach(entry => {
+      filtered.forEach(rawEntry => {
+        const entry = getEntry(rawEntry);
         const unlocked = state.unlockedIds.includes(entry.id) || state.teacherPreview;
         const quizDone = state.quizSolvedIds.includes(entry.id);
-        const eraInfo = ERA_META[entry.era];
+        const eraInfo = getEra(entry.era);
 
         const card = document.createElement('button');
         card.className = `text-left bg-white rounded-3xl overflow-hidden border transition transform hover:-translate-y-0.5 active:scale-98 flex flex-col ${
@@ -1154,19 +1683,19 @@
             ${!unlocked ? `
               <div class="absolute inset-0 flex flex-col items-center justify-center text-white/90 p-2 text-center">
                 <i data-lucide="lock" class="w-7 h-7 mb-1 text-amber-300"></i>
-                <span class="text-xs font-black">${getSpotName(entry)}</span>
+                <span class="text-xs font-black">${getSpotName(rawEntry)}</span>
                 <span class="text-[10px] text-slate-300">${entry.code}</span>
               </div>
             ` : ''}
           </div>
           <div class="p-3 flex-1 flex flex-col justify-between">
             <div>
-              <h3 class="font-black text-sm text-slate-800 leading-tight">${unlocked ? entry.name : '??? (미발견)'}</h3>
-              <p class="text-[11px] text-slate-500 mt-0.5 line-clamp-2">${unlocked ? entry.subtitle : 'AR 탐험에서 찾아보세요!'}</p>
+              <h3 class="font-black text-sm text-slate-800 leading-tight">${unlocked ? entry.name : t('unknownTitle')}</h3>
+              <p class="text-[11px] text-slate-500 mt-0.5 line-clamp-2">${unlocked ? entry.subtitle : t('unknownSub')}</p>
             </div>
             <div class="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between text-[10px] font-bold">
               <span class="text-indigo-600">${entry.keyword}</span>
-              <span class="text-slate-400">${unlocked ? (quizDone ? '퀴즈 완료' : '퀴즈 도전') : '잠김'}</span>
+              <span class="text-slate-400">${unlocked ? (quizDone ? t('quizDone') : t('quizTry')) : t('lockedLabel')}</span>
             </div>
           </div>
         `;
@@ -1175,7 +1704,7 @@
           if (!unlocked) {
             state.currentArId = entry.id;
             switchTab('ar');
-            showToast(`${getSpotName(entry)} 스팟으로 이동했어요!`);
+            showToast(`${getSpotName(rawEntry)} (${entry.code})`);
           } else {
             openDetailModal(entry.id);
           }
@@ -1199,12 +1728,13 @@
         section.className = 'space-y-2';
         section.innerHTML = `
           <div class="flex items-center justify-between px-1">
-            <h3 class="text-sm font-black text-slate-800">${ERA_META[eraKey].title}</h3>
+            <h3 class="text-sm font-black text-slate-800">${getEra(eraKey).title}</h3>
             <span class="text-xs font-bold text-indigo-600">${eraDone} / ${eraItems.length}</span>
           </div>
         `;
 
-        eraItems.forEach((entry, idx) => {
+        eraItems.forEach((rawEntry, idx) => {
+          const entry = getEntry(rawEntry);
           const unlocked = state.unlockedIds.includes(entry.id);
           const quizDone = state.quizSolvedIds.includes(entry.id);
           const row = document.createElement('div');
@@ -1219,17 +1749,17 @@
               }">${idx + 1}</div>
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5 flex-wrap">
-                  <span class="font-black text-sm text-slate-800 truncate">${getSpotName(entry)}</span>
+                  <span class="font-black text-sm text-slate-800 truncate">${getSpotName(rawEntry)}</span>
                   <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-white border border-slate-200 text-slate-600">${entry.code}</span>
                 </div>
                 <div class="text-xs text-slate-500 mt-0.5 truncate">
-                  ${unlocked ? `발견 완료: ${entry.name} ${quizDone ? '★' : ''}` : `힌트: "${entry.keyword}" (${entry.typeLabel})`}
+                  ${unlocked ? `${t('foundPrefix')}${entry.name} ${quizDone ? '★' : ''}` : `${t('hintPrefix')}"${entry.keyword}" (${entry.typeLabel})`}
                 </div>
               </div>
             </div>
             <button class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold transition ${
               unlocked ? 'bg-white border border-emerald-300 text-emerald-700 hover:bg-emerald-50' : 'bg-indigo-600 text-white hover:bg-indigo-700'
-            }">${unlocked ? '다시 보기' : 'AR 소환'}</button>
+            }">${unlocked ? t('viewAgain') : t('summonAr')}</button>
           `;
 
           row.querySelector('button').addEventListener('click', () => {
@@ -1292,14 +1822,15 @@
     }
 
     function openDetailModal(entryId) {
-      const entry = ENTRIES.find(e => e.id === entryId);
-      if (!entry) return;
+      const rawEntry = ENTRIES.find(e => e.id === entryId);
+      if (!rawEntry) return;
+      const entry = getEntry(rawEntry);
       state.modalEntryId = entryId;
 
       document.getElementById('modal-img').src = entry.img;
-      document.getElementById('modal-era-badge').textContent = ERA_META[entry.era].badge;
+      document.getElementById('modal-era-badge').textContent = getEra(entry.era).badge;
       document.getElementById('modal-type-badge').textContent = entry.typeLabel;
-      document.getElementById('modal-code-badge').textContent = `${getSpotName(entry)} · ${entry.code}`;
+      document.getElementById('modal-code-badge').textContent = `${getSpotName(rawEntry)} · ${entry.code}`;
       document.getElementById('modal-title').textContent = entry.name;
       document.getElementById('modal-verse-ref').textContent = `${entry.verseRef} (${entry.keyword})`;
       document.getElementById('modal-verse-text').textContent = `"${entry.verseText}"`;
@@ -1313,7 +1844,7 @@
 
     function renderModalQuiz(entry) {
       const solved = state.quizSolvedIds.includes(entry.id);
-      document.getElementById('modal-quiz-status').textContent = solved ? '★ 별 스탬프 획득 완료!' : '정답을 맞히면 별 +1';
+      document.getElementById('modal-quiz-status').textContent = solved ? t('quizSolvedStatus') : t('quizUnsolvedStatus');
       document.getElementById('modal-quiz-status').className = solved ? 'text-xs font-extrabold text-amber-600' : 'text-xs font-bold text-slate-400';
       document.getElementById('modal-quiz-q').textContent = entry.quizQ;
 
@@ -1338,14 +1869,14 @@
               renderDexView();
               renderMapView();
               launchConfetti();
-              showToast('정답이에요! 믿음 별 스탬프 +1 획득!');
+              showToast(t('toastCorrect'));
             } else {
-              showToast('이미 별 스탬프를 획득한 퀴즈예요!');
+              showToast(t('toastAlreadySolved'));
             }
             renderModalQuiz(entry);
           } else {
             btn.className = 'w-full text-left px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-bold bg-rose-50 border-rose-300 text-rose-700';
-            showToast('아쉬워요! 위 성경 이야기를 다시 읽어볼까요?');
+            showToast(t('toastWrong'));
           }
         });
         optWrap.appendChild(btn);
@@ -1365,8 +1896,8 @@
         video.classList.add('hidden');
         backdrop.classList.remove('hidden');
         state.cameraActive = false;
-        label.textContent = '실제 카메라 켜기';
-        showToast('가상 탐험 배경으로 전환되었어요.');
+        label.textContent = t('camOn');
+        showToast(t('toastCamOff'));
         return;
       }
 
@@ -1384,15 +1915,16 @@
         video.classList.remove('hidden');
         backdrop.classList.add('hidden');
         state.cameraActive = true;
-        label.textContent = '카메라 끄기';
-        showToast('실제 카메라 AR 모드가 켜졌어요!');
+        label.textContent = t('camOff');
+        showToast(t('toastCamOn'));
       } catch (err) {
-        showToast('카메라 권한이 없어 가상 AR 배경 모드로 동작해요.');
+        showToast(t('toastCamFallback'));
       }
     }
 
     function takeArPhoto() {
-      const entry = ENTRIES.find(e => e.id === state.currentArId) || ENTRIES[0];
+      const rawEntry = ENTRIES.find(e => e.id === state.currentArId) || ENTRIES[0];
+      const entry = getEntry(rawEntry);
       const canvas = document.createElement('canvas');
       canvas.width = 720;
       canvas.height = 900;
@@ -1414,10 +1946,10 @@
       ctx.fillRect(0, 0, 720, 92);
       ctx.fillStyle = '#fbbf24';
       ctx.font = 'bold 20px sans-serif';
-      ctx.fillText('2027 교회 초등부 교육목표', 32, 38);
+      ctx.fillText(t('headerSubtitle'), 32, 38);
       ctx.fillStyle = '#ffffff';
       ctx.font = '900 30px sans-serif';
-      ctx.fillText(`믿음의 도감 AR · ${getSpotName(entry)}`, 32, 74);
+      ctx.fillText(`${t('headerTitle')} · ${getSpotName(rawEntry)}`, 32, 74);
 
       const img = document.getElementById('ar-target-img');
       ctx.save();
@@ -1437,7 +1969,7 @@
       ctx.fillRect(0, 700, 720, 200);
       ctx.fillStyle = '#fbbf24';
       ctx.font = 'bold 22px sans-serif';
-      ctx.fillText(`${ERA_META[entry.era].badge} · ${entry.keyword}`, 40, 750);
+      ctx.fillText(`${getEra(entry.era).badge} · ${entry.keyword}`, 40, 750);
       ctx.fillStyle = '#ffffff';
       ctx.font = '900 36px sans-serif';
       ctx.fillText(entry.name, 40, 800);
@@ -1475,18 +2007,36 @@
         renderDexView();
         renderMapView();
         launchConfetti();
-        showToast(`와! "${entry.name}" 도감 등록 완료!`);
+        const locEntry = getEntry(entry);
+        showToast(state.lang === 'ru' ? `Ура! «${locEntry.name}» добавлен в альбом!` : `와! "${locEntry.name}" 도감 등록 완료!`);
       }
       openDetailModal(entry.id);
     }
 
+    function toggleLanguage() {
+      state.lang = state.lang === 'ko' ? 'ru' : 'ko';
+      saveState();
+      applyStaticTranslations();
+      renderArView();
+      renderDexView();
+      renderMapView();
+      renderTeacherView();
+      if (state.modalEntryId && !document.getElementById('detail-modal').classList.contains('hidden')) {
+        openDetailModal(state.modalEntryId);
+      }
+      showToast(t('toastLangChanged'));
+    }
+
     function init() {
       loadState();
+      applyStaticTranslations();
       updateHeader();
       renderArView();
       renderDexView();
       renderMapView();
       renderTeacherView();
+
+      document.getElementById('btn-lang-toggle').addEventListener('click', toggleLanguage);
 
       const baseUrlInput = document.getElementById('teacher-base-url');
       baseUrlInput.value = state.baseUrl;
